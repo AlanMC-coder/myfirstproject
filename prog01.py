@@ -1,5 +1,5 @@
-message = "Hello"
+message = "Good day"
 print(message)
 
-result = 3 + 6
+result = 9 - 6
 print(result)
